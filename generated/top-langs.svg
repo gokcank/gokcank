@@ -9,22 +9,22 @@
   <line x1="24" y1="45" x2="426" y2="45" stroke="#2d2b45" stroke-width="1" />
   <rect x="24" y="58" width="402" height="10" rx="5" fill="#242238" />
   <g clip-path="url(#lang-bar-clip)">
-    <rect x="24.00" y="58" width="283.52" height="10" fill="#A97BFF" />
-    <rect x="307.52" y="58" width="41.60" height="10" fill="#3178c6" />
-    <rect x="349.11" y="58" width="32.52" height="10" fill="#3572A5" />
-    <rect x="381.63" y="58" width="7.94" height="10" fill="#f1e05a" />
-    <rect x="389.57" y="58" width="7.66" height="10" fill="#e34c26" />
-    <rect x="397.24" y="58" width="28.76" height="10" fill="#8B949E" />
+    <rect x="24.00" y="58" width="282.71" height="10" fill="#A97BFF" />
+    <rect x="306.71" y="58" width="41.48" height="10" fill="#3178c6" />
+    <rect x="348.19" y="58" width="33.57" height="10" fill="#3572A5" />
+    <rect x="381.75" y="58" width="7.92" height="10" fill="#f1e05a" />
+    <rect x="389.68" y="58" width="7.64" height="10" fill="#e34c26" />
+    <rect x="397.32" y="58" width="28.68" height="10" fill="#8B949E" />
   </g>
   <circle cx="29" cy="91" r="5" fill="#A97BFF" />
   <text x="41" y="95" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3">Kotlin</text>
-  <text x="210" y="95" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9AA4B2" text-anchor="end">70.5%</text>
+  <text x="210" y="95" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9AA4B2" text-anchor="end">70.3%</text>
   <circle cx="245" cy="91" r="5" fill="#3178c6" />
   <text x="257" y="95" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3">TypeScript</text>
   <text x="426" y="95" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9AA4B2" text-anchor="end">10.3%</text>
   <circle cx="29" cy="118" r="5" fill="#3572A5" />
   <text x="41" y="122" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3">Python</text>
-  <text x="210" y="122" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9AA4B2" text-anchor="end">8.1%</text>
+  <text x="210" y="122" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9AA4B2" text-anchor="end">8.3%</text>
   <circle cx="245" cy="118" r="5" fill="#f1e05a" />
   <text x="257" y="122" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3">JavaScript</text>
   <text x="426" y="122" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9AA4B2" text-anchor="end">2.0%</text>
@@ -33,6 +33,6 @@
   <text x="210" y="149" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9AA4B2" text-anchor="end">1.9%</text>
   <circle cx="245" cy="145" r="5" fill="#8B949E" />
   <text x="257" y="149" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3">Other</text>
-  <text x="426" y="149" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9AA4B2" text-anchor="end">7.2%</text>
+  <text x="426" y="149" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9AA4B2" text-anchor="end">7.1%</text>
   <text x="24" y="183" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#9AA4B2">Calculated across public non-fork repositories</text>
 </svg>
